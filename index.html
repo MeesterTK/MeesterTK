@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ultra Day Rave Ticketing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Ultra Day Rave Tickets</h1>
+    <form id="ticketForm">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="text" name="phone" placeholder="M-Pesa Phone Number" required>
+      <input type="number" name="tickets" placeholder="Number of Tickets" required min="1">
+      <button type="submit">Buy Ticket (M-Pesa)</button>
+    </form>
+    <button id="simulateBtn">Simulate Payment</button>
+    <p id="status"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
